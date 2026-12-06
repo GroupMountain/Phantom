@@ -8,7 +8,8 @@
     "description": "A LeviLamina Bedrock hologram plugin inspired by DecentHolograms.",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "utility"
     ],
     "avatar_url": "https://example.com/phantom/avatar.png"
   },
